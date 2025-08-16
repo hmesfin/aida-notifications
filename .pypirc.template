@@ -1,0 +1,26 @@
+# PyPI Configuration Template
+# Copy this file to ~/.pypirc and update with your credentials
+# 
+# IMPORTANT: Keep your API tokens secure!
+# Never commit .pypirc files to version control
+
+[distutils]
+index-servers =
+    pypi
+    testpypi
+
+[pypi]
+repository = https://upload.pypi.org/legacy/
+username = __token__
+password = pypi-YOUR_PRODUCTION_API_TOKEN_HERE
+
+[testpypi]
+repository = https://test.pypi.org/legacy/
+username = __token__
+password = pypi-YOUR_TEST_API_TOKEN_HERE
+
+# To get API tokens:
+# 1. Go to https://pypi.org/manage/account/token/ (for production)
+# 2. Go to https://test.pypi.org/manage/account/token/ (for testing)
+# 3. Create a new API token with upload permissions
+# 4. Replace the placeholder tokens above with your actual tokens
